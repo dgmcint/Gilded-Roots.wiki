@@ -1,1 +1,1 @@
-Gilded Roots is free and open source under the MIT licence, made by DGMCINT. Not affiliated with FamilySearch, The Church of Jesus Christ of Latter-day Saints, Ancestry or any other company. · [Report a problem](https://github.com/dgmcint/Gilded-Roots/issues)
+Gilded Roots is free and open source (MIT licence) · [Download](https://github.com/dgmcint/Gilded-Roots/releases/latest) · [Report a problem](https://github.com/dgmcint/Gilded-Roots/issues)
