@@ -14,4 +14,4 @@ These are the plans for the next versions of Gilded Roots, roughly in order. Pla
 10. **Ancestral Quest files.** Open Ancestral Quest databases directly, including the newer AQ 16 format.
 11. **Optional online features**, such as working with FamilySearch, that stay off until you turn them on yourself.
 
-Everything will keep to the same promises: free, no accounts, no adverts, and your family's information stays on your computer.
+Everything will keep to the same promises: free, no accounts needed, and nothing goes online unless you choose.
