@@ -10,5 +10,8 @@ These are the plans for the next versions of Gilded Roots, roughly in order. Pla
 6. **Dictating stories.** Talk and the words appear, with the option to keep the recording too, all on your own computer.
 7. **More languages**, starting with the main European ones.
 8. **More of the features PAF users know**: more ready-made lists and reports, faster data entry, and saved groups of people.
+9. **Automatic updates.** When a new version is released, Gilded Roots asks whether to update, then downloads it, checks it and restarts.
+10. **Ancestral Quest files.** Open Ancestral Quest databases directly, including the newer AQ 16 format.
+11. **Optional online features**, such as working with FamilySearch, that stay off until you turn them on yourself.
 
 Everything will keep to the same promises: free, no accounts, no adverts, and your family's information stays on your computer.
