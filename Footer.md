@@ -1,1 +1,0 @@
-Gilded Roots is free and open source (MIT licence) · [Download](https://github.com/dgmcint/Gilded-Roots/releases/latest) · [Report a problem](https://github.com/dgmcint/Gilded-Roots/issues)
